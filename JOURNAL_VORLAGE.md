@@ -3,8 +3,9 @@
 <!--
 Vorlage für das Journal der Projektarbeit Webtechnologien.
 Kopiere sie im Terminal nach JOURNAL.md: cp JOURNAL_VORLAGE.md JOURNAL.md
-Ersetze in JOURNAL.md alles in <spitzen Klammern> und lösche die Kommentare wie diesen.
-Allein: je eine Überschrift unter «Ziele» und «Einträge», und «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
+Ersetzt in JOURNAL.md die Vornamen in <spitzen Klammern> und löscht Überschriften, die Ihr nicht braucht.
+Lösche einen Kommentar wie diesen, sobald Du den Abschnitt darunter geschrieben hast.
+Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 -->
 
 ## Ziele
@@ -14,6 +15,8 @@ Allein: je eine Überschrift unter «Ziele» und «Einträge», und «Wie ich Gi
 ### <Vorname 1>
 
 ### <Vorname 2>
+
+### <Vorname 3>
 
 ## Konzept
 
@@ -25,18 +28,20 @@ Allein: je eine Überschrift unter «Ziele» und «Einträge», und «Wie ich Gi
 
 ### Wie wir Git einsetzen
 
-<!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr es mit Datum und Grund. -->
+<!-- 1–2 Sätze: Wie benennt Ihr Branches, und wer reviewt welchen Pull Request? Ändert sich Euer Vorgehen, ergänzt Ihr den Abschnitt mit Datum und Grund. -->
 
 ## Einträge
 
-<!-- Nach jeder Arbeitssitzung ein Eintrag unter Deinem Vornamen, der neueste oben. Habt Ihr zu zweit gearbeitet, nennt der Eintrag beide. -->
+<!-- Nach jeder Arbeitssitzung ein Eintrag unter Deinem Vornamen, der neueste oben. Habt Ihr zusammen gearbeitet, schreibt eine Person den Eintrag und nennt alle Beteiligten. -->
 
 ### <Vorname 1>
 
 #### <TT.MM.JJJJ>
 
-- Gemacht: <was>
-- Gut gelaufen: <was>
-- Nicht so gut gelaufen: <was>
+- Gemacht: …
+- Gut gelaufen: …
+- Nicht so gut gelaufen: …
 
 ### <Vorname 2>
+
+### <Vorname 3>

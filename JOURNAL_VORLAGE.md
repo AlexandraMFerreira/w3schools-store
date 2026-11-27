@@ -3,7 +3,7 @@
 <!--
 Vorlage für das Journal der Projektarbeit Webtechnologien.
 Kopiere sie im Terminal nach JOURNAL.md: cp JOURNAL_VORLAGE.md JOURNAL.md
-Ersetzt in JOURNAL.md die Vornamen in <spitzen Klammern> und löscht Überschriften, die Ihr nicht braucht.
+Ersetze in JOURNAL.md die Platzhalter in <spitzen Klammern> und lösche Überschriften, die Ihr nicht braucht.
 Lösche einen Kommentar wie diesen, sobald Du den Abschnitt darunter geschrieben hast.
 Allein: «Wie ich Git einsetze» statt «Wie wir Git einsetzen».
 -->
